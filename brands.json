@@ -4,7 +4,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-08-10",
-    "last_checked": "2026-11-09",
+    "last_checked": "2026-11-16",
     "profile": "UK (London-based) functional-beverage brand — premium coffee and ceremonial matcha fortified with added nutrients (collagen or vegan collagen, creatine, 21 vitamins/minerals). Add-on line includes creatine powder, fiber powder, functional mushrooms (Lion's Mane, Tremella), and ashwagandha. All-natural, gluten-free, dairy-free, no artificial sweeteners/added sugar. Founded 2024 by Neil Saada and Neil Marrakchi. Added directly by Pavel 2026-08-10 (not yet independently discovered via the weekly scan) — treat as an anchor going forward.",
     "key_facts": [
       {
@@ -31,7 +31,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-09",
+    "last_checked": "2026-11-16",
     "profile": "Daily greens gummy brand, founded 2023 by Chad Janis. Scaled to $300M ARR in under 4 years; 95% of customers use the product 4-6x/week; ships 10M gummies/day; in 7,000 retail doors. Product line expanded with Grüns Kids (2024), Nütrops (cognitive, 2024), Immün (immune, 2025), Jüced (energy, 2025).",
     "key_facts": [
       {
@@ -61,7 +61,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-09",
+    "last_checked": "2026-11-16",
     "profile": "David Beckham-backed longevity/health-drink brand under parent Prenetics. Flagship product: Daily Ultimate Essentials. Section 2 Brand Spotlight, 2026-08-17 run — see key_facts for the full growth trajectory.",
     "key_facts": [
       {
@@ -139,7 +139,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-09",
+    "last_checked": "2026-11-16",
     "profile": "Berlin-founded (2020) DTC functional beverage brand — powdered energy drinks, hydration mixes, iced teas in sachet/tub format, mixed at home. Positions against canned incumbents (Monster, Red Bull) on cost/shipping-weight economics.",
     "key_facts": [
       {
@@ -266,7 +266,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-09",
+    "last_checked": "2026-11-16",
     "profile": "Pet supplement brand (part of H&H Group).",
     "key_facts": [
       {
@@ -295,7 +295,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-09",
+    "last_checked": "2026-11-16",
     "profile": "London-based pet supplement brand, founded 2018 by Christopher Masanto. ~185 employees as of Apr 2026.",
     "key_facts": [
       {
@@ -325,7 +325,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-09",
+    "last_checked": "2026-11-16",
     "profile": "Dog supplement brand based in Kortrijk, Belgium (legal entity Suppy BV). 100%-natural daily chewies for gut flora, skin/coat, teeth, joints, anal glands, and stress/behavior — gluten-free, grain-free. Sells direct via dogsuppy.com and dogsuppy.co.uk, active mainly in Benelux/UK. Resolved 2026-07-26 after being unidentifiable as 'Dog Supply Co.' in prior runs.",
     "key_facts": [
       {
@@ -356,7 +356,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-09",
+    "last_checked": "2026-11-16",
     "profile": "NYC-based dog supplement brand, founded 2020 by James Shalhoub. ~11 employees as of May 2026. Product line: probiotics + multivitamins.",
     "key_facts": [],
     "geography": "US",
@@ -367,7 +367,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-09",
+    "last_checked": "2026-11-16",
     "profile": "Limited public info found so far on baltousa.com, which reads as primarily an orthopedic-bracing brand (knee/elbow/carpal braces for arthritis, CCL tears, hip dysplasia), not a nutritional supplement brand — worth revisiting whether it's the right anchor for this pet-supplement watch list. ESCALATED 2026-09-07: a second, distinct 'Balto' also exists — a French/Benelux-market canine joint-health supplement (omega-3/EPA/DHA/vitamin E for osteoarthritis) sold under the Artonova brand via ortopetshop.com, unrelated to baltousa.com. Two different companies use the name in the pet space. Recommend a decision next run: split into two entries (Balto USA = bracing, Balto/Artonova EU = supplement) or replace baltousa.com as the anchor if it was never actually a supplement brand. Re-checked 2026-10-12: could not independently re-confirm the Artonova/French joint-supplement side of this flag exists at all (searched directly in English and French, zero mentions of 'Artonova' tied to a Balto product found) -- downgrading confidence on that half of the standing disambiguation flag; the US bracing brand (baltousa.com) remains confirmed real. Recommend re-verifying or retiring the Artonova claim next run rather than continuing to carry it unchanged.",
     "key_facts": [
       {
@@ -2215,6 +2215,142 @@
     "geography": "UK",
     "sources": [
       "https://findniche.com/tiktok/top-sellers-pet-supplies-gb"
+    ]
+  },
+  "David Protein": {
+    "display_name": "David Protein",
+    "category": "human",
+    "status": "discovered",
+    "first_seen": "2026-11-16",
+    "last_checked": "2026-11-16",
+    "profile": "US protein bar/RTD brand (legal entity Linus Technologies, parent Medici Brands), founded 2023 by Peter Rahal (RXBAR co-founder, sold to Kellogg 2017 for $600M) and Zach Ranen. Flagship: 28g-protein/150-calorie bars built on EPG (Epogee's 0.7 cal/g fat substitute). Vertically integrated into its core ingredient via the May 2025 acquisition of Epogee, EPG's exclusive manufacturer (David reportedly consumes ~90% of Epogee's output). Section 2 Brand Spotlight, 2026-11-16 run.",
+    "key_facts": [
+      {
+        "date": "2025-05/06",
+        "fact": "Acquired Epogee (exclusive global EPG manufacturer) alongside a $75M Series A at a $725M valuation.",
+        "source": "https://www.foodnavigator-usa.com/Article/2025/06/02/snack-bar-brand-david-raises-75-million-to-acquire-food-tech-startup"
+      },
+      {
+        "date": "2026-01-23",
+        "fact": "Class action filed in SDNY (Lopez v. David Protein / Linus Technologies) alleging third-party lab tests found calories 78-83% and fat 68-400% above label claims. CEO Peter Rahal publicly disputed the claims (March 12, 2026 letter). No ruling/settlement found as of this run.",
+        "source": "https://www.nutritionaloutlook.com/view/david-protein-faces-class-action-over-caloric-and-fat-labeling-accuracy"
+      },
+      {
+        "date": "2026-09-02",
+        "fact": "Parent Medici Brands closed a $250M Series B (Greenoaks and Valor Equity Partners co-led; Peter Rahal, ICONIQ, Imaginary Ventures participated) at a $2.25B valuation. CEO projects $300M+ 2026 revenue and profitability this year (company-sourced, unaudited). Reported 35,000+ US retail doors (Target, Walmart nationwide since Jan 2026; Costco regional in Texas).",
+        "source": "https://agfundernews.com/one-of-the-fastest-growing-cpg-brands-in-america-david-protein-owner-hits-2-25bn-valuation-on-250m-series-b"
+      }
+    ],
+    "geography": "US (DTC + national mass retail: Target, Walmart, regional Costco; no international expansion found)",
+    "sources": [
+      "https://agfundernews.com/one-of-the-fastest-growing-cpg-brands-in-america-david-protein-owner-hits-2-25bn-valuation-on-250m-series-b",
+      "https://www.axios.com/pro/retail-deals/2026/09/02/david-protein-parent-250-million-225-billion",
+      "https://athletechnews.com/david-protein-parent-raises-250-million-series-b-medici-brands/",
+      "https://agfundernews.com/exclusive-david-protein-scales-alt-fat-epg-capacity-eyes-cpg-deals-as-ceo-targets-300m-revenues-in-2026",
+      "https://www.foodnavigator-usa.com/Article/2025/06/02/snack-bar-brand-david-raises-75-million-to-acquire-food-tech-startup",
+      "https://www.greenqueen.com.hk/david-protein-bar-epogee-epg-fat-seed-oil-ultra-processed/",
+      "https://www.nutritionaloutlook.com/view/david-protein-faces-class-action-over-caloric-and-fat-labeling-accuracy",
+      "https://www.milkkarten.net/p/david-proteins-tiktok-shop-playbook"
+    ]
+  },
+  "TIES": {
+    "display_name": "TIES",
+    "category": "human",
+    "status": "discovered",
+    "first_seen": "2026-11-16",
+    "last_checked": "2026-11-16",
+    "profile": "Men's fertility and performance supplement brand (flagship product 'Foundations'), Austin-based, founded 2025. Targets antioxidant defense, sperm/reproductive health, hormone function.",
+    "key_facts": [
+      {
+        "date": "2026-04-28",
+        "fact": "Launched with a $1.5M seed round led by HumanCo; HumanCo founder Jason H. Karp joined the board. Celebrity backers reported by a secondary source (Scarlett Johansson, Indra Nooyi, Shawn Mendes, Nick Jonas) — not independently confirmed.",
+        "source": "https://www.prnewswire.com/news-releases/introducing-ties-a-foundational-mens-fertility-and-performance-brand-backed-by-1-5m-seed-round-led-by-humanco-and-jason-h-karp-302755334.html"
+      }
+    ],
+    "geography": "US",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/introducing-ties-a-foundational-mens-fertility-and-performance-brand-backed-by-1-5m-seed-round-led-by-humanco-and-jason-h-karp-302755334.html",
+      "https://femtechinsider.com/mens-fertility-supplement-brand-ties-launches-with-1-5m-in-seed-funding/"
+    ]
+  },
+  "Bird&Be": {
+    "display_name": "Bird&Be",
+    "category": "human",
+    "status": "discovered",
+    "first_seen": "2026-11-16",
+    "last_checked": "2026-11-16",
+    "profile": "Canadian fertility-support brand (supplements + at-home testing) taking a 'both partners' approach to fertility.",
+    "key_facts": [
+      {
+        "date": "2026-09-22",
+        "fact": "Closed $13M USD (~$18.3M CAD) all-equity Series A led by BDC Thrive and BFG Partners (BAM Ventures, Founder Collective, Rejuvenation Ventures, HSR Ventures participating); one source says the round actually closed in August 2026. Funds earmarked for clinical research, new products, and retail/pharmacy expansion (recent partners: Ulta Beauty, Mandell's Clinical Pharmacy).",
+        "source": "https://www.nutraingredients.com/Article/2026/10/19/birdbe-raises-13m-to-accelerate-fertility-expansion/"
+      }
+    ],
+    "geography": "Canada",
+    "sources": [
+      "https://www.nutraingredients.com/Article/2026/10/19/birdbe-raises-13m-to-accelerate-fertility-expansion/",
+      "https://betakit.com/birdbe-raises-13-million-usd-series-a-for-fertility-support-platform/",
+      "https://femtechinsider.com/birdbe-raises-13m-to-scale-fertility-supplements-and-tests/"
+    ]
+  },
+  "VitaDog Nutrition": {
+    "display_name": "VitaDog Nutrition",
+    "category": "pet",
+    "status": "discovered",
+    "first_seen": "2026-11-16",
+    "last_checked": "2026-11-16",
+    "profile": "Dog-supplement brand; flagship 'Daily All-In-One' powder (40+ active ingredients, developed over 2 years/24 iterations). Sells DTC and via Chewy.",
+    "key_facts": [
+      {
+        "date": "2025-08 (launch), covered through 2026-06",
+        "fact": "Launched Aug 2025; NutraIngredients covered it in a June 2026 pet-supplement-trend roundup. Self-issued 'Best Dog Supplement in the US 2026' award claim — promotional source, not independently corroborated.",
+        "source": "https://www.barchart.com/story/news/1028582/vitadog-nutrition-announces-launch-of-all-in-one-daily-dog-supplement-with-40-active-ingredients"
+      }
+    ],
+    "geography": "US",
+    "sources": [
+      "https://www.barchart.com/story/news/1028582/vitadog-nutrition-announces-launch-of-all-in-one-daily-dog-supplement-with-40-active-ingredients",
+      "https://thingtesting.com/brands/vitadog-nutrition"
+    ]
+  },
+  "WellJoy (Kent Worldwide)": {
+    "display_name": "WellJoy (Kent Worldwide)",
+    "category": "pet",
+    "status": "discovered",
+    "first_seen": "2026-11-16",
+    "last_checked": "2026-11-16",
+    "profile": "Pet-wellbeing brand from Kent Worldwide/Kent Pet Group — a century-old legacy pet-care manufacturer, not a startup. Line covers dental, joint, skin/coat, immunity, calming, urinary support for dogs and cats. Logged for category completeness; backed by an incumbent rather than an emerging/startup brand.",
+    "key_facts": [
+      {
+        "date": "2025-11 (SUPERZOO debut) / 2026-01 (official launch)",
+        "fact": "Debuted at SUPERZOO 2025, officially launched Jan 2026 via Chewy and Amazon with plans for broader retail/global expansion.",
+        "source": "https://www.prnewswire.com/news-releases/kent-worldwide-introduces-welljoy-a-new-global-pet-wellbeing-brand-built-on-a-century-of-animal-care-expertise-302662652.html"
+      }
+    ],
+    "geography": "US",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/kent-worldwide-introduces-welljoy-a-new-global-pet-wellbeing-brand-built-on-a-century-of-animal-care-expertise-302662652.html",
+      "https://www.businessrecord.com/kent-worldwide-launches-global-pet-care-brand/"
+    ]
+  },
+  "Good Protein": {
+    "display_name": "Good Protein",
+    "category": "human",
+    "status": "discovered",
+    "first_seen": "2026-11-16",
+    "last_checked": "2026-11-16",
+    "profile": "Québec-based plant-based protein-shake maker, founded by Edward Lalonde. Scope note: sits at the edge of 'human supplements' vs. general nutrition/beverage (protein shake, not a classic supplement format) — logged because protein powder/shakes are routinely tracked by supplement trade press and it cleared Section 1 this week; future runs should treat as borderline-scope.",
+    "key_facts": [
+      {
+        "date": "2026-11-10",
+        "fact": "Raised a CA$128M growth round led by SEMCAP's Food & Nutrition fund, with Farm Credit Canada and a Del Monte entity also participating; funds earmarked for next-phase growth.",
+        "source": "https://www.nosh.com/pr/2026/11/10/good-protein-secures-ca128-million-and-semcap-partnership-to-fuel-next-phase-of-growth"
+      }
+    ],
+    "geography": "Canada",
+    "sources": [
+      "https://www.nosh.com/pr/2026/11/10/good-protein-secures-ca128-million-and-semcap-partnership-to-fuel-next-phase-of-growth"
     ]
   }
 }
