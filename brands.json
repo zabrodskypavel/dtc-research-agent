@@ -4,7 +4,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-08-10",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "UK (London-based) functional-beverage brand — premium coffee and ceremonial matcha fortified with added nutrients (collagen or vegan collagen, creatine, 21 vitamins/minerals). Add-on line includes creatine powder, fiber powder, functional mushrooms (Lion's Mane, Tremella), and ashwagandha. All-natural, gluten-free, dairy-free, no artificial sweeteners/added sugar. Founded 2024 by Neil Saada and Neil Marrakchi. Added directly by Pavel 2026-08-10 (not yet independently discovered via the weekly scan) — treat as an anchor going forward.",
     "key_facts": [
       {
@@ -31,7 +31,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "Daily greens gummy brand, founded 2023 by Chad Janis. Scaled to $300M ARR in under 4 years; 95% of customers use the product 4-6x/week; ships 10M gummies/day; in 7,000 retail doors. Product line expanded with Grüns Kids (2024), Nütrops (cognitive, 2024), Immün (immune, 2025), Jüced (energy, 2025).",
     "key_facts": [
       {
@@ -61,7 +61,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "David Beckham-backed longevity/health-drink brand under parent Prenetics. Flagship product: Daily Ultimate Essentials. Section 2 Brand Spotlight, 2026-08-17 run — see key_facts for the full growth trajectory.",
     "key_facts": [
       {
@@ -139,7 +139,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "Berlin-founded (2020) DTC functional beverage brand — powdered energy drinks, hydration mixes, iced teas in sachet/tub format, mixed at home. Positions against canned incumbents (Monster, Red Bull) on cost/shipping-weight economics.",
     "key_facts": [
       {
@@ -266,7 +266,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "Pet supplement brand (part of H&H Group).",
     "key_facts": [
       {
@@ -295,7 +295,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "London-based pet supplement brand, founded 2018 by Christopher Masanto. ~185 employees as of Apr 2026.",
     "key_facts": [
       {
@@ -325,7 +325,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "Dog supplement brand based in Kortrijk, Belgium (legal entity Suppy BV). 100%-natural daily chewies for gut flora, skin/coat, teeth, joints, anal glands, and stress/behavior — gluten-free, grain-free. Sells direct via dogsuppy.com and dogsuppy.co.uk, active mainly in Benelux/UK. Resolved 2026-07-26 after being unidentifiable as 'Dog Supply Co.' in prior runs.",
     "key_facts": [
       {
@@ -356,7 +356,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "NYC-based dog supplement brand, founded 2020 by James Shalhoub. ~11 employees as of May 2026. Product line: probiotics + multivitamins.",
     "key_facts": [],
     "geography": "US",
@@ -367,7 +367,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "Limited public info found so far on baltousa.com, which reads as primarily an orthopedic-bracing brand (knee/elbow/carpal braces for arthritis, CCL tears, hip dysplasia), not a nutritional supplement brand — worth revisiting whether it's the right anchor for this pet-supplement watch list. ESCALATED 2026-09-07: a second, distinct 'Balto' also exists — a French/Benelux-market canine joint-health supplement (omega-3/EPA/DHA/vitamin E for osteoarthritis) sold under the Artonova brand via ortopetshop.com, unrelated to baltousa.com. Two different companies use the name in the pet space. Recommend a decision next run: split into two entries (Balto USA = bracing, Balto/Artonova EU = supplement) or replace baltousa.com as the anchor if it was never actually a supplement brand. Re-checked 2026-10-12: could not independently re-confirm the Artonova/French joint-supplement side of this flag exists at all (searched directly in English and French, zero mentions of 'Artonova' tied to a Balto product found) -- downgrading confidence on that half of the standing disambiguation flag; the US bracing brand (baltousa.com) remains confirmed real. Recommend re-verifying or retiring the Artonova claim next run rather than continuing to carry it unchanged.",
     "key_facts": [
       {
@@ -668,8 +668,8 @@
     "category": "human",
     "status": "discovered",
     "first_seen": "2026-08-10",
-    "last_checked": "2026-08-10",
-    "profile": "Founded 2019 by fitness-influencer Mari Llewellyn and CEO Greg LaVecchia. Started as a single-SKU greens-and-superfoods powder, evolved into a multi-category beverage-and-wellness platform (greens, Sparkling Energy drink, Bloom Pop prebiotic soda, Colostrum & Collagen Peptides). On pace for ~$500M in 2026 revenue, publicly framing its trajectory toward $1B. Section 2 Brand Spotlight, 2026-08-10 run.",
+    "last_checked": "2026-11-23",
+    "profile": "Founded 2019 by fitness-influencer Mari Llewellyn and CEO Greg LaVecchia. Started as a single-SKU greens-and-superfoods powder, evolved into a multi-category beverage-and-wellness platform (greens, Sparkling Energy drink, Bloom Pop prebiotic soda, Bloom Clear Protein, Colostrum & Collagen Peptides). Tracking toward ~$500-600M in 2026 revenue. Section 2 Brand Spotlight twice: 2026-08-10 (original) and 2026-11-23 (revisit — international expansion, loyalty program, Clear Protein line all new since the original spotlight).",
     "key_facts": [
       {
         "date": "2024-01",
@@ -695,9 +695,39 @@
         "date": "2026-04-28",
         "fact": "Forbes feature: on pace for ~$500M 2026 revenue, trajectory toward $1B; beverage arm on track to surpass original supplement business this year.",
         "source": "https://www.forbes.com/sites/yolarobert1/2026/04/28/bloom-nutrition-scaled-to-1-billion-by-prioritizing-its-community-first/"
+      },
+      {
+        "date": "2025-10 (late)",
+        "fact": "First international retail move: Canada launch via Walmart (~300 stores) for the Greens & Superfoods Powder.",
+        "source": "https://retail-insider.com/retail-insider/2025/10/bloom-nutrition-launches-in-canada-with-walmart/"
+      },
+      {
+        "date": "2026-01",
+        "fact": "UK retail entry via an exclusive Holland & Barrett launch -- called the brand's most significant international expansion to date.",
+        "source": "https://retailtimes.co.uk/bloom-nutrition-enters-uk-retail-with-exclusive-launch-at-holland-barrett/"
+      },
+      {
+        "date": "2026 (reported mid-year)",
+        "fact": "Beverage-specific international launches: Bloom Sparkling Energy into France via the Auchan chain, and nationwide into every 7-Eleven store in Australia. A Modern Retail/Digiday interview with Bloom's VP of global growth covers navigating EU/South American ingredient-regulation differences and localizing flavors/branding per market.",
+        "source": "https://www.modernretail.co/operations/how-bloom-nutrition-is-expanding-internationally/"
+      },
+      {
+        "date": "2026 (undated)",
+        "fact": "Launched a formal loyalty program, the 'Bloom Wellness Club' (built on the Zinrelo platform), layered on top of its existing DTC 'Subscribe & Save' subscription option. Separately, a TYB case study credits exclusive IRL community activations (e.g. 'Treat Shoppe Week' pop-ups) with 68% incremental growth during the campaign window -- vendor-sourced, not independently verified.",
+        "source": "https://www.zinrelo.com/tag/retail"
+      },
+      {
+        "date": "2026",
+        "fact": "Launched Bloom Clear Protein, a clear protein drink, with a Target-specific launch -- extending the beverage platform beyond energy/soda into protein.",
+        "source": "https://www.foodbev.com/news/bloom-nutrition-to-launch-clear-protein-drink-at-target-in-2026"
+      },
+      {
+        "date": "2026-11-23",
+        "fact": "Balance note (this run's spotlight research): no FTC action found. BBB lists 8 complaints in 3 years (not accredited). Truth in Advertising has flagged the Greens & Superfoods powder's health claims and influencer-disclosure practices. A class action against a similarly-named but unrelated 'Bloom Nu' energy-drink company (artificial-flavor labeling) targets a different entity -- flagged to pre-empt a name-collision risk in future research, not attributed to Bloom Nutrition.",
+        "source": "https://prod.bbb.org/us/ca/venice/profile/vitamins-and-supplements/bloom-nutrition-llc-1216-1000025318/complaints"
       }
     ],
-    "geography": "US (DTC + national mass retail; no material international expansion found)",
+    "geography": "US core; international expansion accelerated 2025-26 -- Canada (Walmart), UK (Holland & Barrett), France (Auchan), Australia (7-Eleven)",
     "sources": [
       "https://www.forbes.com/sites/yolarobert1/2026/04/28/bloom-nutrition-scaled-to-1-billion-by-prioritizing-its-community-first/",
       "https://www.modernretail.co/operations/exclusive-c4-owner-nutrabolt-acquires-a-minority-stake-in-bloom-nutrition/",
@@ -706,7 +736,14 @@
       "https://www.modash.io/breakdowns/bloom-nutrition-influencer-marketing-strategy",
       "https://www.42signals.com/blog/bloom-nutrition-marketing-strategy/",
       "https://dailydot.com/bloom-greens-advertisements",
-      "https://athletechnews.com/nutrabolt-crosses-200m-in-bloom-investment-insiders-see-likely-majority-stake/"
+      "https://athletechnews.com/nutrabolt-crosses-200m-in-bloom-investment-insiders-see-likely-majority-stake/",
+      "https://www.thegrocer.co.uk/news/bloom-moves-on-uk-female-energy-drinks-market-after-us-breakthrough/720251.article",
+      "https://www.entrepreneur.com/business-news/his-new-product-sold-more-than-100-million-in-one-year-heres-his-strategy",
+      "https://beautymatter.com/articles/tiktok-wellness-sensation-bloom-is-on-the-move-at-retail",
+      "https://digiday.com/marketing/how-bloom-nutrition-is-expanding-internationally/",
+      "https://www.newswire.ca/news-releases/bloom-nutrition-expands-into-canada-with-walmart-launch-863948588.html",
+      "https://www.opensend.com/post/bloom-nutrition-marketing-strategy",
+      "https://www.tyb.xyz/case-studies/bloom-activates-community-at-exclusive-irl-experiences-driving-68-growth-during-treat-shoppe-week"
     ]
   },
   "Thorne": {
@@ -1065,7 +1102,7 @@
     "category": "human",
     "status": "discovered",
     "first_seen": "2026-08-31",
-    "last_checked": "2026-10-26",
+    "last_checked": "2026-11-23",
     "profile": "UK publicly-traded sports-nutrition/supplement company (LSE: APN), founded 2014 by Thomas Ryder (scaffolding apprentice -> FTSE 250 founder, bootstrapped, no formal business background); went public October 2024. Coleen Rooney is both an equity-holding brand ambassador and investor. Retail/wholesale-led model (not DTC-subscription) spanning UK (Holland & Barrett, Tesco, Asda, JD Sports as a 2021 minority investor) and an aggressive 2026 US/Canada push (Walmart, GNC) via licensing and acquisition. Section 1 headline brand (2026-08-31); promoted to a full Section 2 Brand Spotlight (2026-10-26 run) on the strength of its audited, publicly-reported growth.",
     "key_facts": [
       {
@@ -1159,7 +1196,7 @@
     "category": "human",
     "status": "discovered",
     "first_seen": "2026-08-31",
-    "last_checked": "2026-08-31",
+    "last_checked": "2026-11-23",
     "profile": "San Diego liposomal-supplement brand, co-founded 2019 by Shahab and Durana Elmi (building on a company originally started by Chervin Jafarieh in 2018). Bootstrapped to $150M 2025 revenue before raising outside capital. Section 2 Brand Spotlight, 2026-08-31 run — see key_facts for full growth trajectory.",
     "key_facts": [
       {
@@ -1196,6 +1233,11 @@
         "date": "2026-10-22",
         "fact": "Researched as a Section 2 candidate (not selected — already spotlighted 2026-08-31): a Glossy podcast feature confirms the $150M annual revenue figure and 200M+ liposomal sachets sold to date, but gives 3,000% growth over 3 years — inconsistent with Fortune's July 2026 figure of 400% over 3 years and the brand's own Inc. 5000 figure (263%) for an overlapping period; growth-rate claims conflict across sources and remain unreconciled. Retail footprint now reportedly includes nationwide Walmart (2,300+ stores + Walmart.com) and a planned Sam's Club rollout (300 locations) for early December 2026 — these two claims came from this week's Section-2-candidate research and were not independently re-verified by a second source; flagged as moderate confidence. A marketing-style legal blog separately claims an active CA federal false-advertising class action — no docket number found, unconfirmed, not corroborated.",
         "source": "https://www.glossy.co/podcasts/cymbiotika-sold-200-million-liposomal-sachets-now-its-taking-on-the-beauty-supplement-market/"
+      },
+      {
+        "date": "2026-11-14",
+        "fact": "Launched four hero liposomal products (Glutathione, Vitamin C, Irish Sea Moss, Magnesium Complex) chainwide at all Target stores and Target.com -- a second, distinct Target moment from the original Oct 2025 launch (which had been a smaller, 4-SKU test). Researched this run as a Section 2 candidate; not selected (already spotlighted 2026-08-31) -- Bloom Nutrition chosen instead as the fresher, not-yet-spotlighted story.",
+        "source": "https://www.gcimagazine.com/brands-products/ingestibles-supplements/article/22976779/cymbiotika-increases-national-access-with-walmart-expansion"
       }
     ],
     "geography": "US (San Diego HQ); UK, UAE live; EU expansion targeted",
@@ -1254,7 +1296,7 @@
     "category": "human",
     "status": "discovered",
     "first_seen": "2026-09-07",
-    "last_checked": "2026-09-07",
+    "last_checked": "2026-11-23",
     "profile": "Park City/Jackson-based performance-supplement brand founded 2016 by former NFL lineman Jeff Byers and Rob Dyrdek. Differentiates via NSF Certified for Sport status across its full 50+ SKU line, DoD-backed research grants, and B2B/team-supply distribution (200+ pro/collegiate teams, NFL clubs, USA Rugby) alongside DTC subscriptions. Grew rapidly off a 2022 Huberman Lab podcast partnership and is now expanding into national retail (Vitamin Shoppe) after years as primarily direct-to-consumer. Section 2 Brand Spotlight, 2026-09-07 run.",
     "key_facts": [
       {
@@ -2222,7 +2264,7 @@
     "category": "human",
     "status": "discovered",
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "US protein bar/RTD brand (legal entity Linus Technologies, parent Medici Brands), founded 2023 by Peter Rahal (RXBAR co-founder, sold to Kellogg 2017 for $600M) and Zach Ranen. Flagship: 28g-protein/150-calorie bars built on EPG (Epogee's 0.7 cal/g fat substitute). Vertically integrated into its core ingredient via the May 2025 acquisition of Epogee, EPG's exclusive manufacturer (David reportedly consumes ~90% of Epogee's output). Section 2 Brand Spotlight, 2026-11-16 run.",
     "key_facts": [
       {
@@ -2258,7 +2300,7 @@
     "category": "human",
     "status": "discovered",
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "Men's fertility and performance supplement brand (flagship product 'Foundations'), Austin-based, founded 2025. Targets antioxidant defense, sperm/reproductive health, hormone function.",
     "key_facts": [
       {
@@ -2278,7 +2320,7 @@
     "category": "human",
     "status": "discovered",
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "Canadian fertility-support brand (supplements + at-home testing) taking a 'both partners' approach to fertility.",
     "key_facts": [
       {
@@ -2299,7 +2341,7 @@
     "category": "pet",
     "status": "discovered",
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "Dog-supplement brand; flagship 'Daily All-In-One' powder (40+ active ingredients, developed over 2 years/24 iterations). Sells DTC and via Chewy.",
     "key_facts": [
       {
@@ -2319,7 +2361,7 @@
     "category": "pet",
     "status": "discovered",
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "Pet-wellbeing brand from Kent Worldwide/Kent Pet Group — a century-old legacy pet-care manufacturer, not a startup. Line covers dental, joint, skin/coat, immunity, calming, urinary support for dogs and cats. Logged for category completeness; backed by an incumbent rather than an emerging/startup brand.",
     "key_facts": [
       {
@@ -2339,7 +2381,7 @@
     "category": "human",
     "status": "discovered",
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-11-23",
     "profile": "Québec-based plant-based protein-shake maker, founded by Edward Lalonde. Scope note: sits at the edge of 'human supplements' vs. general nutrition/beverage (protein shake, not a classic supplement format) — logged because protein powder/shakes are routinely tracked by supplement trade press and it cleared Section 1 this week; future runs should treat as borderline-scope.",
     "key_facts": [
       {
@@ -2351,6 +2393,46 @@
     "geography": "Canada",
     "sources": [
       "https://www.nosh.com/pr/2026/11/10/good-protein-secures-ca128-million-and-semcap-partnership-to-fuel-next-phase-of-growth"
+    ]
+  },
+  "PONO Wellness": {
+    "display_name": "PONO Wellness",
+    "category": "human",
+    "status": "discovered",
+    "first_seen": "2026-11-23",
+    "last_checked": "2026-11-23",
+    "profile": "Vancouver-based nootropic-beverage startup. Debut product 'Pono Energy Focus,' a single-serve stick-pack drink mix targeting brain fog/cognition. Discovered via this run's human-supplement discovery scan.",
+    "key_facts": [
+      {
+        "date": "2026-11-10",
+        "fact": "Closed an undisclosed seed round led by the family office of Paul and Melissa Meehan (founders of Canadian RTD brand Nütrl Vodka Soda). Financial terms not disclosed.",
+        "source": "https://briefglance.com/articles/ntrl-founders-back-nootropic-startup-pono-in-brain-health-bet"
+      }
+    ],
+    "geography": "Canada (Vancouver)",
+    "sources": [
+      "https://briefglance.com/articles/ntrl-founders-back-nootropic-startup-pono-in-brain-health-bet",
+      "https://www.just-drinks.com/news/nutrl-founders-back-nootropic-drink-firm/"
+    ]
+  },
+  "Rooted Owl": {
+    "display_name": "Rooted Owl",
+    "category": "pet",
+    "status": "discovered",
+    "first_seen": "2026-11-23",
+    "last_checked": "2026-11-23",
+    "profile": "Botanical/hemp-based animal-health brand -- joint, muscle, weight-management, and calming products for dogs, cats, and small animals. NASC Quality Seal holder. Sells via its own site, Chewy, PetSmart, and specialty retail (Tomlinson's Feed in Texas; exclusive US distribution partnership with Veterinary Service Inc.). Named Dr. Barbara Royal, DVM as Senior Veterinary Advisor and Head of Nutrition. Discovered via this run's pet-supplement discovery scan.",
+    "key_facts": [
+      {
+        "date": "2026-11-05",
+        "fact": "Announced 'Calming Oil ADVANCED,' a THC-free, next-generation version of its calming hemp oil, positioned as a response to shifting federal/state hemp regulation. On sale Dec 1, 2026 via its site, Chewy, and select pet specialty retailers.",
+        "source": "https://www.newswire.com/news/rooted-owl-launches-calming-oil-advanced-a-thc-free-highly-concentrated-next"
+      }
+    ],
+    "geography": "US",
+    "sources": [
+      "https://www.newswire.com/news/rooted-owl-launches-calming-oil-advanced-a-thc-free-highly-concentrated-next",
+      "https://www.petfoodprocessing.net/articles/20925-rooted-in-science-rooted-owl-brings-science-backed-solutions-to-the-pet-supplement-category"
     ]
   }
 }
