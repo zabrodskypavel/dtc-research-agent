@@ -4,7 +4,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-08-10",
-    "last_checked": "2026-11-30",
+    "last_checked": "2026-12-07",
     "profile": "UK (London-based) functional-beverage brand — premium coffee and ceremonial matcha fortified with added nutrients (collagen or vegan collagen, creatine, 21 vitamins/minerals). Add-on line includes creatine powder, fiber powder, functional mushrooms (Lion's Mane, Tremella), and ashwagandha. All-natural, gluten-free, dairy-free, no artificial sweeteners/added sugar. Founded 2024 by Neil Saada and Neil Marrakchi. Added directly by Pavel 2026-08-10 (not yet independently discovered via the weekly scan) — treat as an anchor going forward.",
     "key_facts": [
       {
@@ -31,7 +31,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-30",
+    "last_checked": "2026-12-07",
     "profile": "Daily greens gummy brand, founded 2023 by Chad Janis. Scaled to $300M ARR in under 4 years; 95% of customers use the product 4-6x/week; ships 10M gummies/day; in 7,000 retail doors. Product line expanded with Grüns Kids (2024), Nütrops (cognitive, 2024), Immün (immune, 2025), Jüced (energy, 2025).",
     "key_facts": [
       {
@@ -61,7 +61,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-30",
+    "last_checked": "2026-12-07",
     "profile": "David Beckham-backed longevity/health-drink brand under parent Prenetics. Flagship product: Daily Ultimate Essentials. Section 2 Brand Spotlight, 2026-08-17 run — see key_facts for the full growth trajectory.",
     "key_facts": [
       {
@@ -154,7 +154,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-30",
+    "last_checked": "2026-12-07",
     "profile": "Berlin-founded (2020) DTC functional beverage brand — powdered energy drinks, hydration mixes, iced teas in sachet/tub format, mixed at home. Positions against canned incumbents (Monster, Red Bull) on cost/shipping-weight economics.",
     "key_facts": [
       {
@@ -281,7 +281,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-30",
+    "last_checked": "2026-12-07",
     "profile": "Pet supplement brand (part of H&H Group).",
     "key_facts": [
       {
@@ -310,7 +310,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-30",
+    "last_checked": "2026-12-07",
     "profile": "London-based pet supplement brand, founded 2018 by Christopher Masanto. ~185 employees as of Apr 2026.",
     "key_facts": [
       {
@@ -327,6 +327,11 @@
         "date": "2026-10-27",
         "fact": "Expanded distribution into all 1,500+ U.S. PetSmart stores nationwide with four SKUs: Tailored Probiotic Chews, ProBright dental powder, Joint Care Chew Advanced, and Tailored Allergy & Immune Probiotic Chews.",
         "source": "https://www.prnewswire.com/news-releases/petlabco-expands-distribution-into-1-500-petsmart-stores-across-america-302921029.html"
+      },
+      {
+        "date": "2026-12-07",
+        "fact": "Unresolved naming flag: a March 2026 trade piece (insidefmcg.com.au) claims the brand rebranded to \"PawLab\" as it ventures into new categories. This conflicts with October 2026 coverage (NeuraBlend launch, PetSmart expansion, both logged above) which still uses \"PetLabCo\" throughout -- not actioned, flagged for next run to investigate directly rather than assuming either name is wrong.",
+        "source": "https://insidefmcg.com.au/2026/03/17/petlab-rebrands-to-pawlab-as-it-ventures-into-new-categories/"
       }
     ],
     "geography": "UK",
@@ -340,7 +345,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-30",
+    "last_checked": "2026-12-07",
     "profile": "Dog supplement brand based in Kortrijk, Belgium (legal entity Suppy BV). 100%-natural daily chewies for gut flora, skin/coat, teeth, joints, anal glands, and stress/behavior — gluten-free, grain-free. Sells direct via dogsuppy.com and dogsuppy.co.uk, active mainly in Benelux/UK. Resolved 2026-07-26 after being unidentifiable as 'Dog Supply Co.' in prior runs.",
     "key_facts": [
       {
@@ -371,8 +376,8 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-30",
-    "profile": "NYC-based dog supplement brand, founded 2020 by James Shalhoub. ~11 employees as of May 2026. Product line: probiotics + multivitamins.",
+    "last_checked": "2026-12-07",
+    "profile": "NYC-based dog supplement brand, founded 2020 by James Shalhoub. ~11 employees as of May 2026. Product line: probiotics + multivitamins. Library-housekeeping flag (2026-12-07): this entry has zero key_facts and zero sources despite being an anchor checked weekly since 2026-07-26 -- appears to be an incomplete stub rather than evidence of a genuinely quiet brand. Recommend a dedicated from-scratch research pass next run rather than continuing the lighter \"news since last_checked\" check that assumes a fuller baseline profile already exists.",
     "key_facts": [],
     "geography": "US",
     "sources": []
@@ -382,7 +387,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-11-30",
+    "last_checked": "2026-12-07",
     "profile": "Limited public info found so far on baltousa.com, which reads as primarily an orthopedic-bracing brand (knee/elbow/carpal braces for arthritis, CCL tears, hip dysplasia), not a nutritional supplement brand — worth revisiting whether it's the right anchor for this pet-supplement watch list. ESCALATED 2026-09-07: a second, distinct 'Balto' also exists — a canine joint-health supplement (omega-3/EPA/DHA/vitamin E for osteoarthritis) sold under the Artonova brand, originally flagged as French/Benelux-market via ortopetshop.com, unrelated to baltousa.com. Two different companies use the name in the pet space. RESOLVED (partially) 2026-11-30: an Italian retailer (raofarmaceutici.it) sells 'Balto Artonova' joint tablets — this corrects the market geography to Italian, not French/Benelux as prior runs (2026-09-07/10-26) had guessed; ortopetshop.com itself may simply be a pan-European reseller of the Italian product rather than evidence of a separate French line. Recommend still deciding next run whether to split into two entries (Balto USA = bracing, Balto/Artonova Italy = supplement) or replace baltousa.com as the anchor if it was never actually a supplement brand.",
     "key_facts": [
       {
@@ -1216,9 +1221,14 @@
     "category": "human",
     "status": "discovered",
     "first_seen": "2026-08-31",
-    "last_checked": "2026-11-23",
+    "last_checked": "2026-12-07",
     "profile": "San Diego liposomal-supplement brand, co-founded 2019 by Shahab and Durana Elmi (building on a company originally started by Chervin Jafarieh in 2018). Bootstrapped to $150M 2025 revenue before raising outside capital. Section 2 Brand Spotlight, 2026-08-31 run — see key_facts for full growth trajectory.",
     "key_facts": [
+      {
+        "date": "2026-12-03",
+        "fact": "Closed a $50M Series A led by Cambridge Companies SPG -- co-founder Shahab Elmi says it will be the brand's last capital raise. Brings total outside capital to ~$75M; reported 12-14% stake implies a ~$357-417M post-money valuation. Sales now near $200M with 1M+ customers across DTC, retail, Amazon, and TikTok Shop. Proceeds earmarked for retail expansion and new products, including a GLP-1-targeted fiber-and-protein pouch.",
+        "source": "https://wwd.com/beauty-industry-news/wellness/cymbiotika-supplement-funding-cambridge-companies-series-a-1239476487/"
+      },
       {
         "date": "2025 (full year)",
         "fact": "Reached $150M in annual revenue, fully bootstrapped with no outside capital.",
@@ -1965,8 +1975,8 @@
     "category": "human",
     "status": "discovered",
     "first_seen": "2026-10-19",
-    "last_checked": "2026-10-19",
-    "profile": "UK nootropic functional-beverage and supplement brand ('world's first productivity drink'), founded Nov 2023 by influencers Chris Williamson (Modern Wisdom podcast) and James Smith, with manager Luke Betts and Genflow CEO Shan Hanif. Clinically-dosed nootropic RTD cans plus a powder/supplement line, pitched at focus/energy without a crash. Growth is squarely founder-audience-driven (Williamson's podcast functions as a built-in acquisition funnel). Considered and passed over for Section 2 Brand Spotlight, 2026-10-19 run, in favor of AG1 -- flagged here as a strong candidate for a future run.",
+    "last_checked": "2026-12-07",
+    "profile": "UK nootropic functional-beverage and supplement brand ('world's first productivity drink'), founded Nov 2023 by influencers Chris Williamson (Modern Wisdom podcast) and James Smith, with manager Luke Betts and Genflow CEO Shan Hanif. Clinically-dosed nootropic RTD cans plus a powder/supplement line, pitched at focus/energy without a crash. Growth is squarely founder-audience-driven (Williamson's podcast functions as a built-in acquisition funnel). Section 2 Brand Spotlight, 2026-12-07 run (first considered and passed over 2026-10-19 in favor of AG1).",
     "key_facts": [
       {
         "date": "2025 (full year)",
@@ -1982,6 +1992,11 @@
         "date": "2026 (ongoing)",
         "fact": "10,000+ retail doors globally; UK via 500 Sainsbury's stores (meal deal), US via GNC/Vitamin Shoppe/Central Market. Trustpilot ~4.5-4.8/5 across regions; complaints are service/taste, not safety. No lawsuits/FTC action found; revenue figures are company-self-reported.",
         "source": "https://www.just-drinks.com/newsletters/neutonic-aims-to-triple-revenue-on-global-retail-expansion"
+      },
+      {
+        "date": "2026-12-07",
+        "fact": "Section 2 Brand Spotlight revisit: no coverage newer than Apr-Jun 2026 found despite a dedicated search -- the 2026 $25M+ figure remains an unrealized company target, not a confirmed result. One incremental, lower-confidence detail added: a June 2026 blog post claims ~700 US Vitamin Shoppe locations, not independently verified against the retailer.",
+        "source": "https://thesuppplug.blogspot.com/2026/06/neutonic-expands-retail-footprint-with.html"
       }
     ],
     "geography": "UK, expanding US/Australia",
@@ -1991,6 +2006,26 @@
       "https://www.just-drinks.com/newsletters/neutonic-aims-to-triple-revenue-on-global-retail-expansion",
       "https://pulse2.com/neutonic-6-million-raised-at-60-million-valuation-to-accelerate-global-retail-expansion/",
       "https://uk.trustpilot.com/review/neutonic.com"
+    ]
+  },
+  "Gramms": {
+    "display_name": "Gramms",
+    "category": "human",
+    "status": "discovered",
+    "first_seen": "2026-12-07",
+    "last_checked": "2026-12-07",
+    "profile": "Clear, lemonade-flavored protein powder brand, co-founded by Gabriella Walker and Sommer Carroll, launched June 2026. 20g protein per serving. Sold exclusively via TikTok Shop and its own DTC site; Amazon expansion described by founders as 'coming soon.' US. Discovery-scan find, 2026-12-07 run.",
+    "key_facts": [
+      {
+        "date": "2026-06",
+        "fact": "Launched; TikTok Shop banner claims 18.2K units sold. Brand declined to disclose revenue.",
+        "source": "https://www.glossy.co/?p=186949"
+      }
+    ],
+    "geography": "US",
+    "sources": [
+      "https://www.glossy.co/?p=186949",
+      "https://www.trendhunter.com/trends/gramms-lemonade-protein"
     ]
   },
   "GREENIES (dog supplement sub-line)": {
