@@ -4,7 +4,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-14",
     "profile": "UK (London-based) functional-beverage brand — premium coffee and ceremonial matcha fortified with added nutrients (collagen or vegan collagen, creatine, 21 vitamins/minerals). Add-on line includes creatine powder, fiber powder, functional mushrooms (Lion's Mane, Tremella), and ashwagandha. All-natural, gluten-free, dairy-free, no artificial sweeteners/added sugar. Founded 2024 by Neil Saada and Neil Marrakchi. Added directly by Pavel 2026-08-10 (not yet independently discovered via the weekly scan) — treat as an anchor going forward.",
     "key_facts": [
       {
@@ -31,7 +31,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-14",
     "profile": "Daily greens gummy brand, founded 2023 by Chad Janis. Scaled to $300M ARR in under 4 years; 95% of customers use the product 4-6x/week; ships 10M gummies/day; in 7,000 retail doors. Product line expanded with Grüns Kids (2024), Nütrops (cognitive, 2024), Immün (immune, 2025), Jüced (energy, 2025).",
     "key_facts": [
       {
@@ -61,7 +61,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-14",
     "profile": "David Beckham-backed longevity/health-drink brand under parent Prenetics. Flagship product: Daily Ultimate Essentials. Section 2 Brand Spotlight, 2026-08-17 run — see key_facts for the full growth trajectory.",
     "key_facts": [
       {
@@ -154,7 +154,7 @@
     "category": "human",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-14",
     "profile": "Berlin-founded (2020) DTC functional beverage brand — powdered energy drinks, hydration mixes, iced teas in sachet/tub format, mixed at home. Positions against canned incumbents (Monster, Red Bull) on cost/shipping-weight economics.",
     "key_facts": [
       {
@@ -281,7 +281,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-14",
     "profile": "Pet supplement brand (part of H&H Group).",
     "key_facts": [
       {
@@ -310,7 +310,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-14",
     "profile": "London-based pet supplement brand, founded 2018 by Christopher Masanto. ~185 employees as of Apr 2026.",
     "key_facts": [
       {
@@ -332,6 +332,11 @@
         "date": "2026-12-07",
         "fact": "Unresolved naming flag: a March 2026 trade piece (insidefmcg.com.au) claims the brand rebranded to \"PawLab\" as it ventures into new categories. This conflicts with October 2026 coverage (NeuraBlend launch, PetSmart expansion, both logged above) which still uses \"PetLabCo\" throughout -- not actioned, flagged for next run to investigate directly rather than assuming either name is wrong.",
         "source": "https://insidefmcg.com.au/2026/03/17/petlab-rebrands-to-pawlab-as-it-ventures-into-new-categories/"
+      },
+      {
+        "date": "2026-12-14",
+        "fact": "RESOLVED (the 'PetLab rebrands to PawLab' flag carried since 2026-12-07): the insidefmcg.com.au story is about an unrelated Australian pet-cleaning company (founder Tyron Lazar-Tromp, forced into the rename by an Australian trademark conflict) -- a different business from this UK-founded pet-supplement PetLab Co. entirely. Corroborated via a second source (globalpetindustry.com) describing the Australian rebrand's own trademark rationale, plus PetLab Co.'s own 'PETLABCO.' US trademark filed Feb 2026 under PetLab Group Limited (London), confirming it kept its name. Standing flag closed.",
+        "source": "https://globalpetindustry.com/news/pet-brands-update-identities-and-formulas-to-target-nutrition-conscious-owners/"
       }
     ],
     "geography": "UK",
@@ -345,7 +350,7 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-14",
     "profile": "Dog supplement brand based in Kortrijk, Belgium (legal entity Suppy BV). 100%-natural daily chewies for gut flora, skin/coat, teeth, joints, anal glands, and stress/behavior — gluten-free, grain-free. Sells direct via dogsuppy.com and dogsuppy.co.uk, active mainly in Benelux/UK. Resolved 2026-07-26 after being unidentifiable as 'Dog Supply Co.' in prior runs.",
     "key_facts": [
       {
@@ -376,18 +381,29 @@
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-12-07",
-    "profile": "NYC-based dog supplement brand, founded 2020 by James Shalhoub. ~11 employees as of May 2026. Product line: probiotics + multivitamins. Library-housekeeping flag (2026-12-07): this entry has zero key_facts and zero sources despite being an anchor checked weekly since 2026-07-26 -- appears to be an incomplete stub rather than evidence of a genuinely quiet brand. Recommend a dedicated from-scratch research pass next run rather than continuing the lighter \"news since last_checked\" check that assumes a fuller baseline profile already exists.",
-    "key_facts": [],
+    "last_checked": "2026-12-14",
+    "profile": "NYC-based dog supplement brand, founded Sept 2020 by James Shalhoub (ex-investment banking, moved into human-nutrition/wellness, ran a dog-focused newsletter before founding). DTC-first (petfinn.com), also sold via Amazon, Chewy, and Grove Collaborative. NASC-certified; every batch lab-tested before shipping. No recalls or lawsuits found in its ~5-year history (per CanineJournal/Dogster reviews, as of 2026-12-14 check). Library-stub gap closed 2026-12-14 -- prior entries had zero key_facts despite being an anchor checked weekly since 2026-07-26.",
+    "key_facts": [
+      {
+        "date": "background (undated)",
+        "fact": "Started with a 4-product line (Hip & Joint, Multivitamin, Skin & Coat, Calming Aid); has since expanded to 7 supplement SKUs. ~4.5/5 on Dogster review, with price cited as the main complaint.",
+        "source": "https://www.caninejournal.com/finn-dog-supplements-reviews"
+      }
+    ],
     "geography": "US",
-    "sources": []
+    "sources": [
+      "https://petfinn.com/pages/about",
+      "https://www.caninejournal.com/finn-dog-supplements-reviews",
+      "https://www.dogster.com/dog-nutrition/finn-dog-supplements-review",
+      "https://www.presshook.com/brands/finn"
+    ]
   },
   "Balto": {
     "display_name": "Balto",
     "category": "pet",
     "status": "anchor",
     "first_seen": "2026-07-26",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-14",
     "profile": "Limited public info found so far on baltousa.com, which reads as primarily an orthopedic-bracing brand (knee/elbow/carpal braces for arthritis, CCL tears, hip dysplasia), not a nutritional supplement brand — worth revisiting whether it's the right anchor for this pet-supplement watch list. ESCALATED 2026-09-07: a second, distinct 'Balto' also exists — a canine joint-health supplement (omega-3/EPA/DHA/vitamin E for osteoarthritis) sold under the Artonova brand, originally flagged as French/Benelux-market via ortopetshop.com, unrelated to baltousa.com. Two different companies use the name in the pet space. RESOLVED (partially) 2026-11-30: an Italian retailer (raofarmaceutici.it) sells 'Balto Artonova' joint tablets — this corrects the market geography to Italian, not French/Benelux as prior runs (2026-09-07/10-26) had guessed; ortopetshop.com itself may simply be a pan-European reseller of the Italian product rather than evidence of a separate French line. Recommend still deciding next run whether to split into two entries (Balto USA = bracing, Balto/Artonova Italy = supplement) or replace baltousa.com as the anchor if it was never actually a supplement brand.",
     "key_facts": [
       {
@@ -2559,6 +2575,69 @@
     "sources": [
       "https://www.newswire.com/news/rooted-owl-launches-calming-oil-advanced-a-thc-free-highly-concentrated-next",
       "https://www.petfoodprocessing.net/articles/20925-rooted-in-science-rooted-owl-brings-science-backed-solutions-to-the-pet-supplement-category"
+    ]
+  },
+  "Lemme": {
+    "display_name": "Lemme",
+    "category": "human",
+    "status": "discovered",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "profile": "Wellness-gummy/supplement brand co-founded by Kourtney Kardashian Barker and Simon Huck (Command Entertainment Group), launched Sept 2022. Known for Lemme Skin, Lemme Purr, Lemme Sleep, Lemme Debloat gummies. Surfaced via this run's Section 1a discovery scan, not as a genuinely new/emerging brand -- an established brand's new-format launch.",
+    "key_facts": [
+      {
+        "date": "2026-12-04/10",
+        "fact": "Launched Lemme Depuff, its first-ever drink mix (Vitamin C/B6, magnesium, dandelion root extract, Robuvit French oak extract; single-serve stick packs). Strawberry Kiwi exclusive to Target, Mango Punch/Berry Colada on lemmelive.com. Target SoHo launch event Dec 10, Target.com Dec 13, nationwide Target stores Dec 27, 2026.",
+        "source": "https://www.stack3d.com/2026/12/lemme-depuff-drink-mix/"
+      }
+    ],
+    "geography": "US",
+    "sources": [
+      "https://www.stack3d.com/2026/12/lemme-depuff-drink-mix/",
+      "https://www.complex.com/life/a/jaelaniturnerwilliams/lemme-depuff-drink-mix-kourtney-kardashian-target",
+      "https://cosmeticsbusiness.com/kourtney-kardashian-lemme-enters-drinkable-wellness-subcategory"
+    ]
+  },
+  "Heights": {
+    "display_name": "Heights",
+    "category": "human",
+    "status": "discovered",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "profile": "UK 'smart supplement' brand founded 2019 by Dan Murray-Serter and Joel Freeman. Flagship: the Smart Supplement, a 20-ingredient daily multivitamin/nootropic blend, sold via rolling monthly/3-month/12-month DTC subscription (~£54/month). Section 2 Brand Spotlight, 2026-12-14 run.",
+    "key_facts": [
+      {
+        "date": "2026-11 (reported)",
+        "fact": "Opened a £6M crowdfunder on Republic Europe at a £75M pre-money valuation, up from £60M in an earlier round (early 2026) and £35M (2024). Revenue grew from £16.4M (12mo to Sept 2025) to £30M (12mo to Sept 2026) -- ~83% YoY, and ~4x the £7.7M reported for the 12 months to Sept 2024. 60,000+ active monthly subscribers cited in raise materials.",
+        "source": "https://www.thegrocer.co.uk/news/supplements-challenger-heights-opens-6m-crowdfunder-at-75m-valuation/725779.article"
+      },
+      {
+        "date": "2026-01",
+        "fact": "Launched into 400+ Boots stores -- first physical retail listing after a DTC-subscription-only history. A further Holland & Barrett rollout (600 stores) is reportedly planned but the timing is ambiguous across sources (possibly April 2027, not 2026) -- not independently confirmed.",
+        "source": "https://retailtimes.co.uk/fast-growing-supplement-brand-heights-launches-in-boots/"
+      },
+      {
+        "date": "unconfirmed, low-confidence",
+        "fact": "A single US job listing references a 'recent' US launch with more territories planned -- not corroborated by any press release or retailer announcement; flagged, not reported as fact.",
+        "source": "https://app.welcometothejungle.com/jobs/Uk9JU3Rt"
+      },
+      {
+        "date": "2026-12-14",
+        "fact": "Balance note: Trustpilot ~4.5/5 across regional pages (1,400-2,600 reviews); recurring complaints on subscription auto-renewal/pricing-increase friction, offset by strong efficacy praise and a high (80-97%, varies by region) negative-review response rate. No lawsuit/regulatory action found. Growth narrative built on a self-described 'office influencer' tactic (visible desk bottles driving colleague curiosity), conceived 2020 but delayed ~3 years by pandemic office closures.",
+        "source": "https://www.cityam.com/?p=2271059"
+      }
+    ],
+    "geography": "UK (home market); single unconfirmed US-launch signal (job listing only)",
+    "sources": [
+      "https://www.thegrocer.co.uk/news/supplements-challenger-heights-opens-6m-crowdfunder-at-75m-valuation/725779.article",
+      "https://theindustry.beauty/heights-launches-6m-fundraise-to-support-expansion-as-sales-surge/",
+      "https://retailtimes.co.uk/fast-growing-supplement-brand-heights-launches-in-boots/",
+      "https://www.thegrocer.co.uk/news/supplements-challenger-heights-valued-at-60m-in-latest-funding-round/712896.article",
+      "https://www.cityam.com/?p=2271059",
+      "https://cityam.com/?p=2178573",
+      "https://fortune.com/europe/2024/07/30/the-good-life-millennial-entrepreneur-behind-35-million-supplements-startup-heights-dan-murray-serter",
+      "https://milled.com/seedrs/heights-the-consumer-health-brand-with-30m-revenue-and-over-1-5m-orders-gbEPPfP3_EMC9nDM",
+      "https://uk.trustpilot.com/review/yourheights.com"
     ]
   }
 }
